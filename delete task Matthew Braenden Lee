@@ -1,1 +1,7 @@
-
+elif choice =="3":
+show_tasks(tasks)
+index = ask_number(tasks, "Task number to mark as done: ")
+if index is not none:
+tasks[index]["done"] = True
+save_tasks(tasks)
+print("Task marked as done.")
