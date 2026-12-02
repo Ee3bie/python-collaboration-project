@@ -13,8 +13,8 @@ GitHub (branching, pull requests, and merging).
 
 ## How to run
 ```bash
-git clone https://github.com/<maintainer-username>/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/Ee3bie/python-collaboration-project.git
+cd python-collaboration-project
 python main.py
 ```
 On some systems use `python3 main.py`.
