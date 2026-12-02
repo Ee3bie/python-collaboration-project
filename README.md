@@ -22,6 +22,7 @@ On some systems use `python3 main.py`.
 ## Project structure
 | File | Purpose | Member |
 |------|---------|--------|
-| `main.py`, `storage.py`, `helpers.py` | Menu loop, save/load, shared helpers | Person 1 (Maintainer) |
-| `task_actions.py` | Show tasks, add task | Person 2 |
-| `task_updates.py` | Mark done, delete task | Person 3 |
+| `main.py`, `README.md`, `.gitignore` | Menu loop, save/load, shared helpers | Abiel Trystan (260211060001) (Maintainer) |
+| `task_actions.py` | Show tasks, add task | Taqwa Ramadhan Winata (260211060045) |
+| `task_updates.py` | Mark done | Briliant Manuel Wisamsur (260211060086) |
+| `task_updates.py` | delete task | Matthew Braenden Lee (260211060037) |
